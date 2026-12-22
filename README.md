@@ -27,4 +27,4 @@ dotnet tool install --global dotnet-ef
 dotnet ef database update
 dotnet run
 ```
-3. Open http://localhost:5080/swagger
+3. After running, open http://localhost:5080/swagger on your machine
